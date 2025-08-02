@@ -1,0 +1,5 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+const ProductCardSkeleton = () => {
+    return (_jsxs("div", { className: "card h-100  shadow-sm overflow-hidden border-0", "aria-hidden": "true", children: [_jsx("div", { className: "placeholder-wave bg-secondary bg-opacity-25", style: { height: "200px" }, children: _jsx("div", { className: "w-100 h-100 placeholder" }) }), _jsxs("div", { className: "card-body", children: [_jsx("h5", { className: "card-title placeholder-wave", children: _jsx("span", { className: "placeholder col-8 bg-secondary bg-opacity-50 rounded-2" }) }), _jsx("p", { className: "card-text placeholder-wave", children: _jsx("span", { className: "placeholder col-4 bg-secondary bg-opacity-50 rounded-2" }) }), _jsxs("div", { className: "d-flex gap-2 placeholder-wave mt-2", children: [_jsx("span", { className: "placeholder col-3 bg-secondary bg-opacity-50 rounded-pill" }), _jsx("span", { className: "placeholder col-2 bg-secondary bg-opacity-50 rounded-pill" })] })] })] }));
+};
+export default ProductCardSkeleton;

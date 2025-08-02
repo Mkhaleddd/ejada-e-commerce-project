@@ -1,4 +1,4 @@
-import ProductSkeletonList from "@/components/ProductList/ProductSkeletonList";
+import ProductSkeletonList from "../components/ProductList/ProductSkeletonList";
 import { Suspense } from "react";
 import ProductList from "../components/ProductList/ProductList";
 import { Button } from "react-bootstrap";
