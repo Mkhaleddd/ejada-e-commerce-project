@@ -1,0 +1,24 @@
+.footerIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid white;
+  color: black;
+  background-color: white;
+  transition: all 0.3s ease-in-out;
+  font-size: 16px;
+}
+
+.footerIcon:hover {
+  background-color: black;
+  color: white;
+}
+
+.payment-icon {
+  height: 24px;
+  background: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  object-fit: contain;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}

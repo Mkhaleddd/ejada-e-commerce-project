@@ -1,0 +1,29 @@
+
+.active {
+  font-weight: bold;
+  border-bottom: 2px solid black;
+}
+
+.cartIcon {
+  transition: transform 0.3s ease;
+}
+
+.cartIcon:hover {
+  transform: translateY(-2px) scale(1.1);
+  color: #000;
+}
+
+.userIcon {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.userIcon:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+  color: #000;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
